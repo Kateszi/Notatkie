@@ -1,0 +1,25 @@
+# Wirtualne środowiska Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Konfiguracje IDE
+.vscode/
+.idea/
+
+# Zmienne środowiskowe (hasła, klucze)
+.env
+.env.local
+
+# Bazy danych (lokalne)
+*.db
+*.sqlite3
+data/lokalna_baza.db
+
+# Pliki tymczasowe i logi
+crash.log
+*.log
+.pytest_cache/
+scratch/
